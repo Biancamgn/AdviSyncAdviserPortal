@@ -1,0 +1,36 @@
+{
+  "name": "adviser-portal",
+  "version": "1.0.0",
+  "description": "Standalone adviser portal for managing student advising, appointments, and concerns",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "open index.html",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "adviser",
+    "advising",
+    "student",
+    "academic",
+    "appointments",
+    "concerns"
+  ],
+  "author": "DECEE-AdviSync",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/adviser-portal.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "notes": {
+    "backend": "None - All data is hardcoded in js/mock-data.js",
+    "authentication": "Session-based with localStorage (demo credentials in README.md)",
+    "browser_support": "Chrome 90+, Firefox 88+, Safari 14+, Edge 90+",
+    "advisees": "3 sample students with academic records"
+  }
+}
